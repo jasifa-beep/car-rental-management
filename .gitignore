@@ -1,0 +1,6 @@
+.vnev/
+__pycahche__/
+*.pyc
+.pytest_cache/
+data/export/
+reset_password.py
